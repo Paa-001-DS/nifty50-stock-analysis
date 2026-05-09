@@ -30,4 +30,4 @@ streamlit run streamlit_app/app.py
 ## Key Findings
 - Best Performing Stock: TRENT (0.44% avg daily return)
 - Most Volatile Stock: ADANIENT (2.86% volatility)
-- Highest Priced Stock: MARUTI (~₹12,000 avg)
+- Highest Priced Stock: MARUTI (~₹12,000 avg)# Nifty 50 Stock Analysis
